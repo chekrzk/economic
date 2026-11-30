@@ -1,0 +1,8 @@
+---
+title: "Oil Economics Lab"
+lang: ru
+---
+
+```{=html}
+<aside><strong class="brand"><i>▥</i> Oil Economics Lab</strong><p class="small">РАБОЧАЯ ОБЛАСТЬ</p><nav></nav><footer>Курсовая работа<br><b>Тема 7 · Вариант 8</b></footer></aside><main id="quarto-document-content" tabindex="-1"><header><span>Лаборатория &nbsp; / &nbsp; <b id="crumb"></b></span><button id="theme">◐ &nbsp; Тема</button></header><article><div class="eyebrow" id="mode"></div><h1 id="heading"></h1><p class="lead" id="intro"></p><div id="controls"></div><div id="output"></div></article></main><script src="./model.js"></script><script src="./charts.js"></script><script src="./app.js"></script><script async="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js" onload="if(location.hash==='#theory')output()"></script>
+```

@@ -1,0 +1,16 @@
+project:
+  type: default
+  post-render: Rscript R/finalize.R
+  output-dir: _site
+  render:
+    - site.qmd
+  resources:
+    - app.js
+    - model.js
+    - charts.js
+    - style.css
+format:
+  html:
+    template: layout.html
+    minimal: true
+    output-file: index.html
